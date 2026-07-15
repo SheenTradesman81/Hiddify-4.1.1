@@ -22,54 +22,54 @@
 
 
 
-## What is Hiddify app?
+## Что такое приложение Hiddify?
 
-<p dir="ltr" style="font-size: 16px">A multi-platform proxy client based on <a href="https://github.com/SagerNet/sing-box">Sing-box</a> universal proxy tool-chain. Hiddify offers a wide range of capabilities, like automatic node selection, TUN mode, remote profiles etc. Hiddify is ad-free and open-source. With support for a wide range of protocols, it provides a secure and private way for accessing free internet.</p>
+<p dir="ltr" style="font-size: 16px">Мультиплатформенный прокси-клиент, основанный на универсальной цепочке инструментов проксирования <a href="https://github.com/SagerNet/sing-box">Sing-box</a>. Hiddify предлагает широкий спектр возможностей, таких как автоматический выбор узлов, режим TUN, удаленные профили и т.д. Hiddify не содержит рекламы и имеет открытый исходный код. Благодаря поддержке широкого спектра протоколов, он обеспечивает безопасный и приватный способ доступа к свободному интернету.</p>
 
 <div align=center>
-<img width=90% alt="English Demo" src="https://github.com/hiddify/hiddify-app/assets/125398461/ffe5346d-3404-470f-b5e0-4364e23743d2">
+<img width=90% alt="Английская демонстрация" src="https://github.com/hiddify/hiddify-app/assets/125398461/ffe5346d-3404-470f-b5e0-4364e23743d2">
 
 </div>
 
-## 🚀 Main features
+## 🚀 Основные функции
 
-✈️ Multi-platform: Android, iOS, Windows, macOS and Linux
+✈️ Мультиплатформенность: Android, iOS, Windows, macOS и Linux
 
-⭐ Intuitive and accessible UI
+⭐ Интуитивно понятный и доступный пользовательский интерфейс
 
-🔍 Delay based node selection
+🔍 Выбор узла на основе задержки
 
-🟡 Wide range of protocols:
-Vless, Vmess, Reality, TUIC, Hysteria, Wireguard, SSH etc.
+🟡 Широкий спектр протоколов:
+Vless, Vmess, Reality, TUIC, Hysteria, Wireguard, SSH и т.д.
 
-🟡 Subscription link and configuration formats: Sing-box, V2ray, Clash, Clash meta
+🟡 Форматы ссылок на подписки и конфигураций: Sing-box, V2ray, Clash, Clash meta
 
-🔄 Automatic subscription update
+🔄 Автоматическое обновление подписки
 
-🔎 Display profile information including remaining days and traffic usage
+🔎 Отображение информации о профиле, включая оставшиеся дни и использование трафика
 
-🛡 Open source, secure and community driven
+🛡 Открытый исходный код, безопасность и управление сообществом
 
-🌙 Dark and light modes
+🌙 Темная и светлая темы
 
-⚙ Compatible with all proxy management panels
+⚙ Совместимость со всеми панелями управления прокси
 
-⭐ Appropriate configuration for Iran, China, Russia and other countries
+⭐ Подходящая конфигурация для Ирана, Китая, России и других стран
 
-📱 Available on official stores
+📱 Доступно в официальных магазинах
 
-## 🛍️ Get It On Stores
+## 🛍️ Доступно в магазинах
 <a href="https://apps.apple.com/us/app/hiddify-proxy-vpn/id6596777532?platform=iphone"><img height=50px src="https://github.com/user-attachments/assets/a7c62126-07ce-4f18-8197-bbb672f6d8be"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://play.google.com/store/apps/details?id=app.hiddify.com"><img height=50px src="https://github.com/hiddify/hiddify-next/blob/main/docs/google-play-badge.png"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://apps.microsoft.com/detail/Hiddify/9pdfnl3qv2s5?mode=mini" target="_blank"><img height=50px src="https://github.com/hiddify/hiddify-next/assets/125398461/620750bb-4459-41b5-9f86-ba82119345b8" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
 
-## 📥 Direct Download
+## 📥 Прямая загрузка
 
 <div align=left>
 <table>
     <thead align=left>
         <tr>
-            <th>OS</th>
-            <th>Download</th>
+            <th>ОС</th>
+            <th>Скачать</th>
         </tr>
     </thead>
     <tbody align=left>
@@ -118,56 +118,56 @@ Vless, Vmess, Reality, TUIC, Hysteria, Wireguard, SSH etc.
 
 </div>
 
-## ⚙️ Installation and tutorials
+## ⚙️ Установка и руководства
 
-**Find tutorial information on our wiki page by clicking on image below.**
+**Найдите информацию по руководствам на нашей вики-странице, нажав на изображение ниже.**
 
 <div align="center">
 
-[![Tutorials on Wiki](https://github.com/hiddify/hiddify-app/assets/125398461/95bb5cf8-c143-4934-87d6-b9d4c31e035e)](https://hiddify.com/app/)
+[![Руководства на вики](https://github.com/hiddify/hiddify-app/assets/125398461/95bb5cf8-c143-4934-87d6-b9d4c31e035e)](https://hiddify.com/app/)
 
 
 </div>
 
-## 🌎 Translations
+## 🌎 Переводы
 
     
-You can improve existing languages or contribute new ones either by editing the JSON files in `/assets/translations` or [![Translate with Inlang](https://img.shields.io/badge/%20-%20-3ECF8E?logo=i18next&logoColor=white)](https://fink.inlang.com/github.com/hiddify/hiddify-app) by using [Inlang online editor](https://fink.inlang.com/github.com/hiddify/hiddify-app).    
+Вы можете улучшить существующие языки или добавить новые, отредактировав файлы JSON в `/assets/translations` или [![Перевести с Inlang](https://img.shields.io/badge/%20-%20-3ECF8E?logo=i18next&logoColor=white)](https://fink.inlang.com/github.com/hiddify/hiddify-app) используя [онлайн-редактор Inlang](https://fink.inlang.com/github.com/hiddify/hiddify-app).    
 
 
-## ✏️ Acknowledgements
+## ✏️ Благодарности
 
-We would like to express our sincere appreciation to the contributors of the following projects, whose robust foundation and innovative features have significantly enhanced the success and functionality of this project.
+Мы хотели бы выразить искреннюю признательность участникам следующих проектов, чья надежная основа и инновационные функции значительно повысили успех и функциональность этого проекта.
 
 - [Sing-box](https://github.com/SagerNet/sing-box)
-- [Sing-box for Android](https://github.com/SagerNet/sing-box-for-android)
-- [Sing-box for Apple](https://github.com/SagerNet/sing-box-for-apple)
+- [Sing-box для Android](https://github.com/SagerNet/sing-box-for-android)
+- [Sing-box для Apple](https://github.com/SagerNet/sing-box-for-apple)
 - [Clash](https://github.com/Dreamacro/clash)
 - [Clash Meta](https://github.com/MetaCubeX/Clash.Meta)
 - [FClash](https://github.com/Fclash/Fclash)
-- [Vazirmatn Font by Saber Rastikerdar](https://github.com/rastikerdar/vazirmatn)
-- [Others](./pubspec.yaml)
+- [Шрифт Vazirmatn от Saber Rastikerdar](https://github.com/rastikerdar/vazirmatn)
+- [Другие](./pubspec.yaml)
 
-## 🎯 Donation and Support
+## 🎯 Пожертвования и поддержка
 
-The easiest way to support us is to click on the star (⭐) at the top of this page.
+Самый простой способ поддержать нас — нажать на звезду (⭐) в верхней части этой страницы.
 
 <div align=center>
     
 <a href="https://next.ossinsight.io/widgets/official/analyze-repo-stars-history?repo_id=643504282" target="_blank" style="display: block" align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://next.ossinsight.io/widgets/official/analyze-repo-stars-history/thumbnail.png?repo_id=643504282&image_size=auto&color_scheme=dark" width="721" height="auto">
-    <img alt="Star History of hiddify/hiddify-app" src="https://next.ossinsight.io/widgets/official/analyze-repo-stars-history/thumbnail.png?repo_id=643504282&image_size=auto&color_scheme=light" width="721" height="auto">
+    <img alt="История звезд hiddify/hiddify-app" src="https://next.ossinsight.io/widgets/official/analyze-repo-stars-history/thumbnail.png?repo_id=643504282&image_size=auto&color_scheme=light" width="721" height="auto">
   </picture>
 </a>
 
 </div>
 
-We also need financial support for our services. All of our activities are done voluntarily and financial support will be spent on the development of the project. You can view our support addresses [here](https://hiddify.com/donation-and-support/).
+Нам также нужна финансовая поддержка для наших сервисов. Вся наша деятельность выполняется на добровольных началах, и финансовая поддержка будет направлена на развитие проекта. Вы можете посмотреть адреса для поддержки [здесь](https://hiddify.com/donation-and-support/).
 
-## 👩‍🏫 Collaboration and Contact Information
+## 👩‍🏫 Сотрудничество и контактная информация
 
-Hiddify is a community driven project. If you're interested in contributing, please read the [contribution guidelines](./CONTRIBUTING.md). We would specially appreciate any help we can get in these areas: **Flutter, Go, iOS development (Swift), Android development (Kotlin).**
+Hiddify — это проект, управляемый сообществом. Если вы заинтересованы во внесении своего вклада, пожалуйста, прочитайте [руководство для участников](./CONTRIBUTING.md). Мы были бы особенно признательны за любую помощь в следующих областях: **Flutter, Go, разработка для iOS (Swift), разработка для Android (Kotlin).**
 
 <div align=center>
 
@@ -180,22 +180,4 @@ Hiddify is a community driven project. If you're interested in contributing, ple
 [![Twitter](https://img.shields.io/twitter/follow/hiddify_com?color=%231DA1F2&logo=twitter&logoColor=1DA1F2&style=flat-square)](https://twitter.com/intent/follow?screen_name=hiddify_com)
 
 </div>
-
-<p align=center>
- We appreciate all people who are participating in this project. Some people here and many many more outside of Github. It means a lot to us. ♥
- </p>
- 
-<p align=center> 
-<a href="https://github.com/hiddify/hiddify-app/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=hiddify/hiddify-next" />
-</a>
-</p>
-<p align=center>
- Made with <a rel="" target="_blank" href="https://contrib.rocks">Contrib.Rocks</a> 
-</p>
-
-
-
-
-
-
+````
